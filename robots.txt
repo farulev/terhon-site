@@ -1,0 +1,13 @@
+User-Agent: *
+Allow: /
+Allow: /api/terrarium
+Disallow: /api/
+Disallow: /checkout
+Disallow: /renewal
+Disallow: /settings
+Disallow: /welcome/
+Disallow: /reset-password
+Disallow: /forgot-password
+
+Host: https://terhon.com
+Sitemap: https://terhon.com/sitemap.xml
