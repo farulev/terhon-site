@@ -3,7 +3,7 @@
   window.__terhonHybridLoaded = true;
 
   var DEFAULT_CONFIG = {
-    backendUrl: "https://nations-elect-stationery-coins.trycloudflare.com",
+    backendUrl: "https://api.terhon.com",
     permanentApiUrl: "https://api.terhon.com",
     apkDownloadUrl: "https://github.com/farulev/terhon-site/releases/latest/download/terhon-latest.apk",
     windowsDownloadUrl: "https://github.com/farulev/terhon-site/releases/latest/download/Terhon.exe",
