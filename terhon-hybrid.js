@@ -13,11 +13,10 @@
   var cfg = Object.assign({}, DEFAULT_CONFIG);
   window.TERHON_CONFIG = cfg;
 
-  var isRu = /^\/(terhon-site\/)?ru(\/|$|\.)/.test(location.pathname);
-  var basePrefix = location.pathname.indexOf("/terhon-site/") === 0 ? "/terhon-site/" : "/";
+  var isRu = /^\/ru(\/|$|\.)/.test(location.pathname);
 
   var origFetch = window.fetch.bind(window);
-  origFetch(basePrefix + "terhon-config.json", { cache: "no-store" })
+  origFetch("/terhon-config.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (j && j.backendUrl) {
@@ -80,7 +79,7 @@
     if (!mapped) {
       return origFetch(input, init);
     }
-    var opts = Object.assign({}, init || {}, { mode: "cors" });
+    var opts = Object.assign({}, init || {}, { mode: "cors", credentials: "include" });
     return origFetch(mapped, opts)
       .then(function (resp) {
         if (resp.status >= 502 && resp.status <= 530) {
