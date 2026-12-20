@@ -1,0 +1,7 @@
+{
+  "backendUrl": "https://nations-elect-stationery-coins.trycloudflare.com",
+  "permanentApiUrl": "https://api.terhon.com",
+  "apkDownloadUrl": "https://github.com/farulev/terhon-site/releases/latest/download/terhon-latest.apk",
+  "windowsDownloadUrl": "https://github.com/farulev/terhon-site/releases/latest/download/Terhon.exe",
+  "telegramBot": "https://t.me/farulevbot"
+}
