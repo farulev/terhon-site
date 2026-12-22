@@ -57,9 +57,8 @@
   // Terhon Zen Apple scroll-reveal & 60fps hero parallax
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var groups=[
+    {sel:'.tz-statement h2, .tz-statement p',step:80,max:2},
     {sel:'.tz-h2',step:0},
-    {sel:'.tz-about-lead',step:60},
-    {sel:'.tz-about-card',step:70,max:4},
     {sel:'.tz-rail a',step:65,max:4},
     {sel:'.tz-poster-vis a',step:90,max:2},
     {sel:'.tz-poster-copy',step:120},
